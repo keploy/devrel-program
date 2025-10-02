@@ -1,727 +1,522 @@
 <!DOCTYPE html>
-<!--[if lt IE 9 ]>
-<html class="no-js oldie" lang="en">
-  <![endif]-->
-  <!--[if IE 9 ]>
-  <html class="no-js oldie ie9" lang="en">
-    <![endif]-->
-    <!--[if (gte IE 9)|!(IE)]><!-->
-    <html class="no-js" lang="en">
-      <!--<![endif]-->
-      <head>
-        <!--- basic page needs
-          ================================================== -->
-        <meta charset="utf-8">
-        <title>Keploy Developer Relations Program</title>
-        <meta name="description" content="Keploy Developer Relations Program">
-        <meta name="author" content="Keploy.io">
-        <!-- mobile specific metas
-          ================================================== -->
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <!-- CSS
-          ================================================== -->
-        <link rel="stylesheet" href="css/base.css">
-        <link rel="stylesheet" href="css/vendor.css">
-        <link rel="stylesheet" href="css/main.css">
-        <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
-        <!-- script
-          ================================================== -->
-        <script src="js/modernizr.js"></script>
-        <script src="js/pace.min.js"></script>
-        <!-- favicons
-          ================================================== -->
-          <link rel="canonical" href="https://devrel.keploy.io/" />
-          <link rel="icon" href="./images/favicon.png" type="image/png">
-        <style>
-          ::-webkit-scrollbar {
-          width: 12px;
-          height: 8px;
-          }
-          /* Style the track of the scroll bar */
-          ::-webkit-scrollbar-track {
-          background-color: #F5DEB3; /* set background color */
-          }
-          /* Style the thumb of the scroll bar */
-          ::-webkit-scrollbar-thumb {
-          background-color: #6f0a0d; /* set thumb color */
-          }
-          .innerdiv {
-          transform: scale(0.9);
-          /* margin: 1rem; */
-          display: grid;
-          grid-gap: 1.5rem;
-          grid-template-rows: repeat(2, 36rem);
-          grid-template-columns: repeat(4, 33rem);
-          color:white;
-          }
-          .eachdiv {
-          padding: 4rem 5rem;
-          border-radius: 0.8rem;
-          color: white!important;
-          }
-          .div1 {
-          background: #E35134;
-          grid-column: 1/3;
-          grid-row: 1/2;
-          }
-          .div2 {
-          background: #E35134;
-          grid-column: 1/2;
-          grid-row: 2/3;
-          }
-          .div3 {
-          background: #E35134;
-          grid-column: 4/5;
-          grid-row: 1/3;
-          color: black;
-          }
-          .div4 {
-          background: #E35134;
-          grid-column: 3/4;
-          grid-row: 1/2;
-          color: black;
-          }
-          .div5 {
-          background: #E35134;
-          grid-column: 2/4;
-          grid-row: 2/3;
-          }
-          .div6 {
-          background: #E35134;
-          grid-column: 1/5;
-          grid-row: 3/5;
-          }
-          @media only screen and (max-width:791px){
-          .outerdiv{
-          display: none;
-          }
-          }
-          .userdetails {
-          display: flex;
-          }
-          .imgbox {
-          margin-right: 1rem;
-          }
-          .imgbox img {
-          border-radius: 50%;
-          max-width: 70px;
-          height: 70px;
-          width:70px;
-          }
-          .detbox {
-          display: flex;
-          flex-direction: column;
-          justify-content: flex-start;
-          text-align: justify;
-          }
-          .detbox p {
-          margin: 0;
-          }
-          .detbox .name {
-          color: white;
-          font-size: 2rem;
-          margin-bottom: 0.1rem;
-          font-family: "montserrat-medium", sans-serif;
-          font-weight: 600;
-          }
-          .detbox .designation {
-          color: white;
-          font-size: 15px;
-          font-family: "montserrat-medium", sans-serif;
-          text-decoration: none;
-          }
-          .review {
-          display: flex;
-          text-align: left;
-          margin-top:-50px;
-          }
-        </style>
-      </head>
-      <body id="top">
-        <!-- <div class="modal" data-aos="fade-up">
-          <div class="modal-body">
-            <div class="modal-close">
-              <button onclick="modalClose()">Close</button>
-
-            </div>
-            <img src="./images/cohort3.png" class="modal-img" />
-            <img src="./images/cohort3mob.png" class="modal-img-mob" />
-          </div>
-        </div> -->
-        <div style="display:relative">
-        <header class="s-header">
-          <div class="header-logo">
-            <a class="site-logo" href="index.html">
-            <img src="./images/keploy-logo.png" style="transform: scale(2); margin-left:20px" alt="Homepage">
-            </a>
-          </div>
-          <nav class="header-nav">
-            <a href="#0" class="header-nav__close" title="close"><span>Close</span></a>
-            <div class="header-nav__content">
-              <h3>Navigation</h3>
-              <ul class="header-nav__list">
-                <li class="current"><a class="smoothscroll"  href="#home" title="home">Home</a></li>
-                <li><a class="smoothscroll"  href="#about" title="about">About</a></li>
-                <li><a class="smoothscroll"  href="#program" title="program">Program</a></li>
-                <li><a class="smoothscroll"  href="#next" title="next">Next Cohort</a></li>
-                <li><a class="smoothscroll"  href="#community" title="community">Community</a></li>
-                <li><a class="smoothscroll"  href="#join" title="join">Join</a></li>
-              </ul>
-              <ul class="header-nav__social">
-                <li><a href="https://keploy.slack.com/"><i class="fa fa-slack"></i></a></li>
-                <li><a href="https://twitter.com/Keployio"><i class="fa fa-twitter"></i></a></li>
-                <li><a href="https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg"><i class="fa fa-youtube"></i></a></li>
-                <li><a href="https://www.linkedin.com/company/keploy/"><i class="fa fa-linkedin"></i></a></li>
-                <li><a href="https://keploy.io/blog"><i class="fa fa-rss"></i></a></li>
-              </ul>
-            </div>
-          </nav>
-          <a class="header-menu-toggle" href="#0">
-          <span class="header-menu-text">Menu</span>
-          <span class="header-menu-icon"></span>
-          </a>
-        </header>
-        <!-- end s-header -->
-        <!-- home
-          ================================================== -->
-        <section id="home" class="s-home target-section" data-parallax="scroll"  data-natural-width=3000 data-natural-height=2000 data-position-y=center>
-          <div class="overlay" ></div>
-          <div class="shadow-overlay"></div>
-          <div class="home-content">
-            <div class="row home-content__main">
-              <h1>
-                Keploy Developer <br/>Relations Program
-              </h1>
-              <h3>Get into the world of DevRels and experience <br/> of being one for a month</h3>
-              <div class="home-content__buttons">
-                <a href="https://forms.gle/Fr3TwNUni2RRnZhNA" class=" btn btn--stroke">
-                Apply
-                </a>
-                <a href="https://tinyurl.com/KeployDevRel7" class="btn btn--stroke">
-                Know More
-                </a>
-              </div>
-            </div>
-            <div class="home-content__scroll">
-              <a href="#about" class="scroll-link smoothscroll">
-              <span>Scroll Down</span>
-              </a>
-            </div>
-            <!-- <div class="home-content__line"></div> -->
-          </div>
-          <!-- end home-content -->
-          <ul class="home-social">
-            <li>
-              <a href="https://keploy.slack.com/"><i class="fa fa-slack" aria-hidden="true"></i><span>Slack</span></a>
-            </li>
-            <li>
-              <a href="https://twitter.com/Keployio"><i class="fa fa-twitter" aria-hidden="true"></i><span>Twiiter</span></a>
-            </li>
-            <li>
-              <a href="https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg"><i class="fa fa-youtube" aria-hidden="true"></i><span>Youtube</span></a>
-            </li>
-            <li>
-              <a href="https://www.linkedin.com/company/keploy/"><i class="fa fa-linkedin" aria-hidden="true"></i><span>Linkedin</span></a>
-            </li>
-            <li>
-              <a href="https://keploy.io/blog"><i class="fa fa-rss" aria-hidden="true"></i><span>Blog</span></a>
-            </li>
-          </ul>
-          <!-- end home-social -->
-        </section>
-        <!-- end s-home -->
-        <!-- about
-          ================================================== -->
-        <section id='about' class="s-about">
-          <div class="row section-header has-bottom-sep" data-aos="fade-up">
-            <div class="col-full">
-              <h3 class="subhead subhead--dark">Hello There</h3>
-              <h1 class="display-1 display-1--light">We Are Keploy</h1>
-            </div>
-          </div>
-          <!-- end section-header -->
-          <div class="row about-desc" data-aos="fade-up">
-            <div class="col-full">
-              <p>
-                Keploy is a functional testing toolkit for developers. As an open source organisation, we believe everything should be  community-driven. We want folks to come together
-                with us and experience what it is like to be that DevRel and learn and grow with the experience they gain! Here's the DevRel Program in Numbers
-              </p>
-            </div>
-          </div>
-          <!-- end about-desc -->
-          <div class="row about-stats stats block-1-4 block-m-1-2 block-mob-full" data-aos="fade-up">
-            <div class="col-block stats__col ">
-              <div class="stats__count">6</div>
-              <h5>Cohorts</h5>
-            </div>
-            <div class="col-block stats__col">
-              <div class="stats__count">5000</div>
-              <h5>Applications</h5>
-            </div>
-            <div class="col-block stats__col">
-              <div class="stats__count">330</div>
-              <h5>DevRels</h5>
-            </div>
-            <div class="col-block stats__col">
-              <div class="stats__count">15</div>
-              <h5>Onboarded</h5>
-            </div>
-          </div>
-          <!-- end about-stats -->
-          <!-- <div class="about__line"></div> -->
-        </section>
-        <!-- end s-about -->
-        <!-- services
-          ================================================== -->
-        <section id='program' class="s-services">
-          <div class="row section-header has-bottom-sep" data-aos="fade-up">
-            <div class="col-full">
-              <h3 class="subhead">DevRel Program</h3>
-              <h1 class="display-2">Wanna know what it is like to be a DevRel?</h1>
-            </div>
-          </div>
-          <!-- end section-header -->
-          <div class="row services-list block-1-2 block-tab-full">
-            <div class="col-block service-item" data-aos="fade-up">
-              <div class="service-icon">
-                <img src="./images/learn.gif" alt="Learn gif"/>
-              </div>
-              <div class="service-text">
-                <h3 class="h2">Learn</h3>
-                <p>Learn the day-to-day tasks of a DevRel</p>
-              </div>
-            </div>
-            <div class="col-block service-item" data-aos="fade-up">
-              <div class="service-icon">
-                <img src="./images/content.gif" alt="Content gif"/>
-              </div>
-              <div class="service-text">
-                <h3 class="h2">Make Content</h3>
-                <p>Learn to write and make Technical content (2nd most important task of being a DevRel)</p>
-              </div>
-            </div>
-            <div class="col-block service-item" data-aos="fade-up">
-              <div class="service-icon">
-                <img src="./images/grow.gif" alt="Grow gif"/>
-              </div>
-              <div class="service-text">
-                <h3 class="h2">Grow</h3>
-                <p>If a DevRel person is an actor, the community is their stage. Learn to grow with the community</p>
-              </div>
-            </div>
-          </div>
-          <!-- end services-list -->
-        </section>
-        <!-- end s-services -->
-        <!-- NEXT DEVREL COHORT -->
-        <!-- <section id="next" class="s-services" style="margin-top:-200px">
-          <div class="intro-wrap">
-            <div class="row section-header has-bottom-sep light-sep" data-aos="fade-up">
-              <div class="col-full">
-                <h3 class="subhead">DevRel Cohort 3.0</h3>
-                <h1 class="display-2 display-2--dark">Applications Close In</h1>
-              </div>
-            </div>
-<script src="https://cdn.logwork.com/widget/countdown.js"></script>
-<div>
-<a href="https://logwork.com/countdown-yt11" class="countdown-timer" style="margin-top:-130px" data-timezone="Asia/Kolkata" data-textcolor="#fff" data-date="2023-04-30 12:00" data-background="#644a3c" data-digitscolor="#ff904d" data-unitscolor="#ff904d"><span style="color:white">.</span></a>
-          </div>
-        </section> -->
-        <!-- works
-          ================================================== -->
-        <section id='community' class="s-works">
-          <div class="intro-wrap">
-            <div class="row section-header has-bottom-sep light-sep" data-aos="fade-up">
-              <div class="col-full">
-                <h3 class="subhead">Community❤️</h3>
-                <h1 class="display-2 display-2--light">Look at what the previous folks have to say!</h1>
-              </div>
-            </div>
-            <!-- end section-header -->
-          </div>
-          <!-- end intro-wrap -->
-          <div class="row works-content">
-            <div class="outerdiv">
-              <div class="innerdiv">
-                <div class="eachdiv div1">
-                  <div class="userdetails">
-                    <div class="imgbox">
-                      <img src="./images/testimonials/sanskriti.jpg" alt="">
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keploy Developer Relations Program</title>
+    <meta name="description" content="Keploy Developer Relations Program - Get into the world of DevRels and experience being one for a month">
+    <meta name="author" content="Keploy.io">
+    
+    <link rel="canonical" href="https://devrel.keploy.io/" />
+    <link rel="icon" href="./images/favicon.png" type="image/png">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        keploy: {
+                            primary: '#FF4D4D',
+                            secondary: '#E35134',
+                            dark: '#2D1B1E',
+                            light: '#FFF5F5',
+                            accent: '#FF904D'
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <script>
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark')
+        } else {
+            document.documentElement.classList.remove('dark')
+        }
+    </script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #FF4D4D 0%, #FF904D 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .dark .glass-effect {
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+    </style>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
+    
+    <nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-8">
+                    <a href="#home" class="flex items-center">
+                        <img src="./images/keploy-logo.png" alt="Keploy" class="h-8">
+                    </a>
+                    <div class="hidden md:flex space-x-6">
+                        <a href="#home" class="text-sm font-medium hover:text-keploy-primary transition-colors">Home</a>
+                        <a href="#about" class="text-sm font-medium hover:text-keploy-primary transition-colors">About</a>
+                        <a href="#program" class="text-sm font-medium hover:text-keploy-primary transition-colors">Program</a>
+                        <a href="#community" class="text-sm font-medium hover:text-keploy-primary transition-colors">Community</a>
+                        <a href="#newsletter" class="text-sm font-medium hover:text-keploy-primary transition-colors">Newsletter</a>
                     </div>
-                    <div class="detbox">
-                      <p class="name">Sanskriti Harmukh</p>
-                      <p class="designation">GitHub Campus Expert</p>
-                    </div>
-                  </div>
-                  <div class="review">
-                    <p>
-                    <h4>If you are someone who is looking forward to stepping into the domain of DevRel and is eager to learn its goals in an open source organization then we have a space created for you called Keploy's DevRel Cohort, to boost up your learning and enhance your way of approaching a solution to a problem being a DevRel.</h4>
-                    </p>
-                  </div>
                 </div>
-                <div class="eachdiv div2">
-                  <div class="userdetails" style="margin-top:-10px !important">
-                    <div class="imgbox">
-                      <img src="./images/testimonials/animesh.jpg" alt="">
-                    </div>
-                    <div class="detbox">
-                      <p class="name" style="font-size:16px; text-align: left;">Animesh Pathak</p>
-                      <p class="designation" style="margin-top:-4px">Gold MLSA</p>
-                    </div>
-                  </div>
-                  <div class="review" >
-                    <p >
-                    <h5 style="line-height:1.6 !important" >My experience of DevRel Cohort 1.0 will forever resonate in my heart. I am able to improve my skills. All in all, the virtual atmosphere is simply uplifting and I am enjoying this work with such a great and impressive team!</h5>
-                    </p>
-                  </div>
-                </div>
-                <div class="eachdiv div3">
-                  <div class="userdetails" >
-                    <div class="imgbox">
-                      <img src="./images/testimonials/roy.jpg" alt="">
-                    </div>
-                    <div class="detbox">
-                      <p class="name" style="font-size:16px; text-align: left;">Jyotirmoy Roy</p>
-                      <p class="designation">IRLamigo</p>
-                    </div>
-                  </div>
-                  <div class="review" >
-                    <p>
-                    <h4>Participating in Keploy's DevRel Cohort as a mentee was an exceptional journey that enriched my knowledge and skills about DevRel role in an open-source company. The program helped me to effectively communicate with diverse stakeholders and understand the accountability of a DevRel. I'm grateful for the mentors' constant support and constructive feedback that aided me in making progress.</h4>
-                    </p>
-                  </div>
-                </div>
-                <div class="eachdiv div4">
-                  <div class="userdetails">
-                    <div class="imgbox">
-                      <img src="https://avatars.githubusercontent.com/u/65999534?v=4" alt="">
-                    </div>
-                    <div class="detbox">
-                      <p class="name" style="font-size:16px; text-align: left;">Diganta Kr Banik</p>
-                      <p class="designation" style="margin-top:-4px">Web Developer</p>
-                    </div>
-                  </div>
-                  <div class="review">
-                    <p>
-                    <h5>DevRel was something new to me. I had a great experience during the cohort as a mentee and learnt a lot during the contribution period. If you want to experience what a DevRel is, this program is a really great opportunity to understand the roles and responsibilites of a devrel.</h5>
-                    </p>
-                  </div>
-                </div>
-                <div class="eachdiv div5">
-                  <div class="userdetails">
-                    <div class="imgbox">
-                      <img src="./images/testimonials/shashwat.jpg" alt="">
-                    </div>
-                    <div class="detbox">
-                      <p class="name">Shashwat Gupta</p>
-                      <p class="designation">Backend Developer</p>
-                    </div>
-                  </div>
-                  <div class="review">
-                    <p>
-                    <h4>Keploy's DevRel Cohort has been a game-changer. Immersed in Developer Relations within open-source, I learned effective communication and the key role DevRel plays. Expert mentorship and collaborative peers enriched the journey. For those curious about DevRel's role in open-source, this program is an ideal gateway to explore and learn.</h4>
-                    </p>
-                  </div>
-                </div>
-                <div class="eachdiv div6">
-                  <div class="userdetails">
-                    <div class="imgbox">
-                      <img src="https://arindam-majumder.vercel.app/static/media/HeroImage.4740728022c691f81573.jpg" alt="">
-                    </div>
-                    <div class="detbox">
-                      <p class="name" style="font-size:16px; text-align: left;">Arindam Majumder</p>
-                      <p class="designation" style="margin-top:-4px">DevRel @getpieces </p>
-                    </div>
-                  </div>
-                  <div class="review">
-                    <p>
-                    <h4>It was a Great learning Experience and got to explore many aspects of DevRel. If you want to experience what a DevRel is, this program is a really great opportunity to understand the roles and responsibilites and how to navigate them.</h4>
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <!-- <div class="masonry">
-                <div class="masonry__brick" data-aos="fade-up">
-                    <div class="item-folio">
-                        
-                        <div class="item-folio__thumb">
-                            <p href="images/portfolio/gallery/g-shutterbug.jpg" class="thumb-link" title="Shutterbug" data-size="1050x700">
-                                <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Getting into the world of DevRel🥑 with <a href="https://twitter.com/Keployio?ref_src=twsrc%5Etfw">@Keployio</a>. Looking to learn and network with wonderful folks! Excited for the next 25 days! Had a lot fun discussing about Keploy and DevRel today! Thanks to <a href="https://twitter.com/sonichigo1219?ref_src=twsrc%5Etfw">@sonichigo1219</a> <a href="https://twitter.com/Senzkriti?ref_src=twsrc%5Etfw">@Senzkriti</a> <a href="https://t.co/eIpbu2Tmy1">pic.twitter.com/eIpbu2Tmy1</a></p>&mdash; Diganta Kr Banik🥑 (@banik_diganta) <a href="https://twitter.com/banik_diganta/status/1603458303253544960?ref_src=twsrc%5Etfw">December 15, 2022</a></blockquote> 
-                            </p>
-                        </div>
                 
-                        <div class="item-folio__thumb">
-                            <p href="images/portfolio/gallery/g-shutterbug.jpg" class="thumb-link" title="Shutterbug" data-size="1050x700">
-                            <blockquote class="twitter-tweet"><p lang="en" dir="ltr">DevRel cohort 2.0 🥑 orientation call done and dusted 🫰<br>Looking forward to learning about Keploy and DevRel with <a href="https://twitter.com/Keployio?ref_src=twsrc%5Etfw">@Keployio</a> as a contributor for the next 25 days 🔥<br>Special thanks to <a href="https://twitter.com/sonichigo1219?ref_src=twsrc%5Etfw">@sonichigo1219</a> <a href="https://twitter.com/Senzkriti?ref_src=twsrc%5Etfw">@Senzkriti</a> for the awesome session ❤️ <a href="https://t.co/QJs6b7lo0S">pic.twitter.com/QJs6b7lo0S</a></p>&mdash; Barkatul Mujauddin🥑 (@barkatul_twt) <a href="https://twitter.com/barkatul_twt/status/1603673015061188608?ref_src=twsrc%5Etfw">December 16, 2022</a></blockquote>
-                        </p>
-                        </div>
-                
-                    </div>
-                </div> 
-                                    <div class="masonry__brick" data-aos="fade-up">
-                    <div class="item-folio">
-                        
-                        <div class="item-folio__thumb">
-                            <p href="images/portfolio/gallery/g-shutterbug.jpg" class="thumb-link" title="Shutterbug" data-size="1050x700">
-                                <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Getting into the world of DevRel🥑 with <a href="https://twitter.com/Keployio?ref_src=twsrc%5Etfw">@Keployio</a>. Looking to learn and network with wonderful folks! Excited for the next 25 days! Had a lot fun discussing about Keploy and DevRel today! Thanks to <a href="https://twitter.com/sonichigo1219?ref_src=twsrc%5Etfw">@sonichigo1219</a> <a href="https://twitter.com/Senzkriti?ref_src=twsrc%5Etfw">@Senzkriti</a> <a href="https://t.co/eIpbu2Tmy1">pic.twitter.com/eIpbu2Tmy1</a></p>&mdash; Diganta Kr Banik🥑 (@banik_diganta) <a href="https://twitter.com/banik_diganta/status/1603458303253544960?ref_src=twsrc%5Etfw">December 15, 2022</a></blockquote> 
-                            </p>
-                        </div>
-                
-                        <div class="item-folio__thumb">
-                            <p href="images/portfolio/gallery/g-shutterbug.jpg" class="thumb-link" title="Shutterbug" data-size="1050x700">
-                            <blockquote class="twitter-tweet"><p lang="en" dir="ltr">DevRel cohort 2.0 🥑 orientation call done and dusted 🫰<br>Looking forward to learning about Keploy and DevRel with <a href="https://twitter.com/Keployio?ref_src=twsrc%5Etfw">@Keployio</a> as a contributor for the next 25 days 🔥<br>Special thanks to <a href="https://twitter.com/sonichigo1219?ref_src=twsrc%5Etfw">@sonichigo1219</a> <a href="https://twitter.com/Senzkriti?ref_src=twsrc%5Etfw">@Senzkriti</a> for the awesome session ❤️ <a href="https://t.co/QJs6b7lo0S">pic.twitter.com/QJs6b7lo0S</a></p>&mdash; Barkatul Mujauddin🥑 (@barkatul_twt) <a href="https://twitter.com/barkatul_twt/status/1603673015061188608?ref_src=twsrc%5Etfw">December 16, 2022</a></blockquote>
-                        </p>
-                        </div>
-                
-                    </div>
+                <div class="flex items-center space-x-4">
+                    <a href="https://github.com/keploy/keploy" target="_blank" class="flex items-center p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors text-gray-700 dark:text-gray-300 hover:text-keploy-primary dark:hover:text-keploy-accent">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        <span class="ml-2 bg-keploy-primary/10 dark:bg-keploy-accent/10 text-keploy-primary dark:text-keploy-accent px-2 py-1 rounded-full text-xs font-semibold">3.2k</span>
+                    </a>
+                    
+                    <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                        <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                        <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+                    
+                    <a href="https://forms.gle/Fr3TwNUni2RRnZhNA" target="_blank" class="hidden sm:inline-flex px-5 py-2 bg-gradient-to-r from-keploy-primary to-keploy-accent text-white rounded-full font-semibold text-sm hover:shadow-lg hover:scale-105 transition-all duration-300">
+                        Apply Now
+                    </a>
+                    
+                    <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
                 </div>
-                </div>  -->
             </div>
-            <!-- end col-full -->
-          </div>
-          <!-- end works-content -->
-        </section>
-        <!-- end s-works -->
-        <!-- clients
-          ================================================== -->
-        <section id="clients" class="s-clients">
-          <div class="row section-header" data-aos="fade-up">
-            <div class="col-full">
-              <h3 class="subhead">COMMUNITY❤️</h3>
-              <h1 class="display-2">Look at what the previous folks have to say!</h1>
-            </div>
-          </div>
-          <div class="row clients-testimonials" data-aos="fade-up">
-            <div class="col-full">
-              <div class="testimonials">
-                <div class="testimonials__slide">
-                  <p>If you are someone who is looking forward to stepping into the domain of DevRel and is eager to learn its goals in an open source organization then we have a space created for you called Keploy's DevRel Cohort, to boost up your learning and enhance your way of approaching a solution to a problem being a DevRel.</p>
-                  <img src="./images/testimonials/sanskriti.jpg" alt="Author image" class="testimonials__avatar">
-                  <div class="testimonials__info">
-                    <span class="testimonials__name">Sanskriti Harmukh</span> 
-                    <span class="testimonials__pos">GitHub Campus Expert</span>
-                  </div>
-                </div>
-                <div class="testimonials__slide">
-                  <p>My experience of DevRel Cohort 1.0 will forever resonate in my heart. I am able to improve my skills. All in all, the virtual atmosphere is simply uplifting and I am enjoying this work with such a great and impressive team!</p>
-                  <img src="./images/testimonials/animesh.jpg" alt="Author image" class="testimonials__avatar">
-                  <div class="testimonials__info">
-                    <span class="testimonials__name">Animesh Pathak</span> 
-                    <span class="testimonials__pos">Gold MLSA</span>
-                  </div>
-                </div>
-                <div class="testimonials__slide">
-                  <p>Participating in Keploy's DevRel Cohort as a mentee was an exceptional journey that enriched my knowledge and skills about the DevRel role in an open-source company. The program helped me to effectively communicate with diverse stakeholders and understand the accountability of a DevRel. I'm grateful for the mentors' constant support and constructive feedback that aided me in making progress. The collaboration with other mentees was also an enjoyable experience that added to the learning curve.</p>
-                  <img src="./images/testimonials/roy.jpg" alt="Author image" class="testimonials__avatar">
-                  <div class="testimonials__info">
-                    <span class="testimonials__name">Jyotirmoy Roy</span> 
-                    <span class="testimonials__pos">IRLamigo</span>
-                  </div>
-                </div>
-                <div class="testimonials__slide">
-                  <p>DevRel was something new to me. I had a great experience during the cohort as a mentee and learnt a lot during the contribution period. If you want to experience what a DevRel is, this program is a really great opportunity to understand the roles and responsibilites of a devrel.</p>
-                  <img src="./images/testimonials/diganta.jpg" alt="Author image" class="testimonials__avatar">
-                  <div class="testimonials__info">
-                    <span class="testimonials__name">Diganta Kr Banik</span> 
-                    <span class="testimonials__pos">Web Developer</span>
-                  </div>
-                </div>
-                <div class="testimonials__slide">
-                  <p>Being a mentee of Keploy's DevRel Cohort was a great experience for me. I learned a lot about the role and responsibilities of a DevRel in an open-source organization, and how to communicate effectively with different stakeholders. The mentors were very supportive and helpful, and they gave me valuable feedback and guidance throughout the program. I also enjoyed collaborating with other mentees.</p>
-                  <img src="./images/testimonials/barkatul.jpg" alt="Author image" class="testimonials__avatar">
-                  <div class="testimonials__info">
-                    <span class="testimonials__name">Barkatul Mujauddin</span> 
-                    <span class="testimonials__pos">Founder HackForCode</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <!-- end s-clients -->
-        <!-- contact
-          ================================================== -->
-        <section id="join" class="s-contact">
-          <div class="overlay"></div>
-          <!-- <div class="contact__line"></div> -->
-          <div class="row section-header" data-aos="fade-up">
-            <div class="col-full">
-              <!-- <h3 class="subhead">Join Our API Community Today!</h3> -->
-              <h1 class="display-2 display-2--light">Join Our API Community Today!</h1>
-            </div>
-          </div>
-          <div class="row contact-content" data-aos="fade-up">
-            <div class="contact-primary">
-              <h3 class="h6">Get Involved In The Community Today!</h3>
-              <img src="./images/slack.png" alt="Slack Image"/>
-              <!-- <img src="./images/slack2.png"/> -->
-              <button class="join-btn"><a href="https://keploy.slack.com/">Join Slack</a></button>
-            </div>
-            <!-- end contact-primary -->
-            <div class="contact-secondary">
-              <div class="contact-info">
-                <!-- <h3 class="h6 hide-on-fullwidth">Contact Info</h3> -->
-                <div class="cinfo">
-                  <h2 style="color:rgb(47 43 40);">
-                  Meet students, mentors and educators around the world excited about APIs and technology!!</h5>
-                </div>
-                <ul class="contact-social">
-                  <li><a href="https://keploy.slack.com/"><i class="fa fa-slack"></i></a></li>
-                  <li><a href="https://twitter.com/Keployio"><i class="fa fa-twitter"></i></a></li>
-                  <li><a href="https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg"><i class="fa fa-youtube"></i></a></li>
-                  <li><a href="https://www.linkedin.com/company/keploy/"><i class="fa fa-linkedin"></i></a></li>
-                  <li><a href="https://keploy.io/blog"><i class="fa fa-rss"></i></a></li>
-                </ul>
-                <!-- end contact-social -->
-              </div>
-              <!-- end contact-info -->
-            </div>
-            <!-- end contact-secondary -->
-          </div>
-          <!-- end contact-content -->
-        </section>
-        <!-- end s-contact -->
-        <!-- <section>
-          <div style="width: 100%; height:200px;background:orange; display: flex; flex-direction: column; justify-content: center;align-items: center;"><button style="margin:0 auto;">Join The Next Cohort Today!</button></div>
-          </section> -->
-        <!-- footer
-          ================================================== -->
-        <!--================Impress Area =================-->
-        <section class="impress_area">
-          <div class="container">
-            <div class="impress_inner">
-              <h2 class="mb-30">Sign-up for the newsletter!</h2>
-              <aside class="f_widget">
-                <div id="mc_embed_signup">
-                  <form id="newsletter" target="" action="" method="post"  class="subscribe_form relative ">
-                    <div class="input-group d-flex flex-row justify-content-center ">
-                      <input name="email" class="input" placeholder="Enter email" onfocus="this.placeholder = ''" onblur="this.placeholder = 'Enter email address'" required="" type="email">
-                      <button class="btn sub-btn submit-btn" style="border:1px;"><span class="lnr lnr-arrow-right"></span></button>
-                    </div>
-                    <div class="mt-10 info"></div>
-                  </form>
-                  <div class="alert alert-warning alert-msg text-hide" role="alert">
-                  </div>
-                </div>
-              </aside>
-            </div>
-          </div>
-        </section>
-        <!--================End Impress Area =================-->
-        <!--================Footer Area =================-->
-        <footer class="footer_area">
-          <div class="container">
-            <div class="row footer_inner">
-              <div class="col-lg-5 col-sm-6">
-                <aside class="f_widget ab_widget">
-                  <div class="f_title">
-                    <h3>Copyright © 2023  Keploy Inc.</h3>
-                  </div>
-                  <p>Developers experience for e2e testing. Toolkit that creates test-cases and data mocks from API calls, DB queries, etc.</p>
-                </aside>
-              </div>
-              <div class="col-lg-5 col-sm-6">
-                <aside class="f_widget news_widget">
-                  <div class="f_title">
-                    <h3>Newsletter</h3>
-                  </div>
-                  <p>Stay updated with our latest trends</p>
-                  <div id="mc_embed_signup-impress">
-                    <form id="newsletter-1" target="" action="" method="post" class="subscribe_form relative">
-                      <div class="input-group d-flex flex-row justify-content-center">
-                        <input name="email" class="input" placeholder="Enter email address" onfocus="this.placeholder = ''" onblur="this.placeholder = 'Email Address '" required="" type="email">
-                        <button class="btn sub-btn submit-btn" style="border:1px; right:0px;"><span class="lnr lnr-arrow-right"></span></button>
-                      </div>
-                      <div class="mt-10 info"></div>
-                    </form>
-                    <div class="alert alert-warning alert-msg text-hide" role="alert"></div>
-                  </div>
-                </aside>
-              </div>
-              <div class="col-lg-2">
-                <aside class="f_widget social_widget">
-                  <div class="f_title">
-                    <h3>Find us on</h3>
-                  </div>
-                  <p>Let us be social</p>
-                  <ul class="list" style="margin-left:0">
-                    <li><a href="https://keploy.slack.com/"><i class="fa fa-slack"></i></a></li>
-                    <li><a href="https://twitter.com/Keployio"><i class="fa fa-twitter"></i></a></li>
-                    <li><a href="https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg"><i class="fa fa-youtube"></i></a></li>
-                    <li><a href="https://www.linkedin.com/company/keploy/"><i class="fa fa-linkedin"></i></a></li>
-                    <li><a href="https://keploy.io/blog"><i class="fa fa-rss"></i></a></li>
-                  </ul>
-                </aside>
-              </div>
-            </div>
-          </div>
-        </footer>
-        <!-- photoswipe background
-          ================================================== -->
-        <div aria-hidden="true" class="pswp" role="dialog" tabindex="-1">
-          <div class="pswp__bg"></div>
-          <div class="pswp__scroll-wrap">
-            <div class="pswp__container">
-              <div class="pswp__item"></div>
-              <div class="pswp__item"></div>
-              <div class="pswp__item"></div>
-            </div>
-            <div class="pswp__ui pswp__ui--hidden">
-              <div class="pswp__top-bar">
-                <div class="pswp__counter"></div>
-                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button> <button class="pswp__button pswp__button--share" title=
-                  "Share"></button> <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button> <button class="pswp__button pswp__button--zoom" title=
-                  "Zoom in/out"></button>
-                <div class="pswp__preloader">
-                  <div class="pswp__preloader__icn">
-                    <div class="pswp__preloader__cut">
-                      <div class="pswp__preloader__donut"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-                <div class="pswp__share-tooltip"></div>
-              </div>
-              <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button> <button class="pswp__button pswp__button--arrow--right" title=
-                "Next (arrow right)"></button>
-              <div class="pswp__caption">
-                <div class="pswp__caption__center"></div>
-              </div>
-            </div>
-          </div>
         </div>
-        <!-- end photoSwipe background -->
-        <!-- preloader
-          ================================================== -->
-        <!-- <div id="preloader">
-          <div id="loader">
-            <div class="line-scale-pulse-out">
-              <div></div>
-              <div></div>
-              <div></div>
-              <div></div>
-              <div></div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
+            <div class="px-4 py-3 space-y-2">
+                <a href="#home" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">Home</a>
+                <a href="#about" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">About</a>
+                <a href="#program" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">Program</a>
+                <a href="#community" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">Community</a>
+                <a href="#newsletter" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">Newsletter</a>
+                <a href="https://forms.gle/Fr3TwNUni2RRnZhNA" target="_blank" class="block px-3 py-2 bg-gradient-to-r from-keploy-primary to-keploy-accent text-white rounded-lg text-center">Apply Now</a>
             </div>
-          </div>
-        </div> -->
-        <!-- Java Script
-          ================================================== -->
-        <script src="js/jquery-3.2.1.min.js"></script>
-        <script src="js/plugins.js"></script>
-        <script src="js/main.js"></script>
-        <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-        <script>
-          // function modalClose(){
-          //   $('.modal:first').css('display','none');
-          //   $('body').css('overflow','auto');
-          // }
-          // $(document).on('keydown scroll mousewheel touchmove', function(event) {
-          //   if ($('#modal').is(':visible')) {
-          //     event.preventDefault();
-          //   }
-          // });
-        </script>  
-      </div>
-      </body>
-    </html>
+        </div>
+    </nav>
+
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <div class="absolute inset-0 bg-white dark:bg-gray-900"></div>
+        
+        <div class="absolute inset-0 opacity-10 dark:opacity-20 mix-blend-normal">
+            <iframe src='https://my.spline.design/void-8YAp4o6ANG5IOpuS8PH8ymlc/' frameborder='0' width='100%' height='100%' style="pointer-events: none;"></iframe>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="space-y-8 animate-fade-in">
+                <h1 class="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight">
+                    <span class="gradient-text">Keploy Developer</span><br/>
+                    <span class="text-gray-900 dark:text-white">Relations Program</span>
+                </h1>
+                
+                <p class="text-xl sm:text-2xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                    Get into the world of DevRels and experience<br/>being one for a month
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
+                    <a href="https://forms.gle/Fr3TwNUni2RRnZhNA" target="_blank" class="group px-8 py-4 bg-gradient-to-r from-keploy-primary to-keploy-accent text-white rounded-full font-semibold text-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 flex items-center space-x-2">
+                        <span>Apply Now</span>
+                        <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                        </svg>
+                    </a>
+                    
+                    <a href="https://tinyurl.com/KeployDevRel7" target="_blank" class="px-8 py-4 border-2 border-keploy-primary text-keploy-primary dark:border-keploy-accent dark:text-keploy-accent rounded-full font-semibold text-lg hover:bg-keploy-primary hover:text-white dark:hover:bg-keploy-accent dark:hover:text-white transition-all duration-300">
+                        Learn More
+                    </a>
+                </div>
+                
+                <div class="flex justify-center space-x-6 pt-8">
+                    <a href="https://keploy.slack.com/" target="_blank" class="text-gray-600 dark:text-gray-400 hover:text-keploy-primary dark:hover:text-keploy-accent transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></svg>
+                    </a>
+                    <a href="https://twitter.com/Keployio" target="_blank" class="text-gray-600 dark:text-gray-400 hover:text-keploy-primary dark:hover:text-keploy-accent transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg" target="_blank" class="text-gray-600 dark:text-gray-400 hover:text-keploy-primary dark:hover:text-keploy-accent transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/company/keploy/" target="_blank" class="text-gray-600 dark:text-gray-400 hover:text-keploy-primary dark:hover:text-keploy-accent transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="https://keploy.io/blog" target="_blank" class="text-gray-600 dark:text-gray-400 hover:text-keploy-primary dark:hover:text-keploy-accent transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-1.924c-.615 0-1.076.252-1.076.889v1.111h3l-.238 3h-2.762v8h-3v-8h-2v-3h2v-1.923c0-2.022 1.064-3.077 3.461-3.077h2.539v3z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-gray-400 dark:text-gray-600 hover:text-keploy-primary dark:hover:text-keploy-accent transition-colors">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-slide-up">
+                <h3 class="text-keploy-primary dark:text-keploy-accent font-semibold text-lg mb-2">Hello There</h3>
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6">We Are Keploy</h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-4xl mx-auto">
+                    Keploy is a functional testing toolkit for developers. As an open source organisation, we believe everything should be community-driven. We want folks to come together with us and experience what it is like to be that DevRel and learn and grow with the experience they gain!
+                </p>
+            </div>
+            
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold mb-3 gradient-text">Here's the DevRel Program in Numbers</h3>
+                <p class="text-gray-600 dark:text-gray-400">Our growing community and impact</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center items-center mb-4">
+                        <div class="w-16 h-16 rounded-full bg-keploy-primary/20 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-keploy-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-5xl font-bold gradient-text mb-2">6</p>
+                    <p class="text-gray-600 dark:text-gray-300 font-medium">Cohorts Completed</p>
+                </div>
+                <div class="glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center items-center mb-4">
+                        <div class="w-16 h-16 rounded-full bg-keploy-accent/20 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-keploy-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-5xl font-bold gradient-text mb-2">5000+</p>
+                    <p class="text-gray-600 dark:text-gray-300 font-medium">Applications</p>
+                </div>
+                <div class="glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center items-center mb-4">
+                        <div class="w-16 h-16 rounded-full bg-keploy-primary/20 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-keploy-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-5xl font-bold gradient-text mb-2">330+</p>
+                    <p class="text-gray-600 dark:text-gray-300 font-medium">DevRels Trained</p>
+                </div>
+                <div class="glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center items-center mb-4">
+                        <div class="w-16 h-16 rounded-full bg-keploy-accent/20 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-keploy-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-5xl font-bold gradient-text mb-2">15+</p>
+                    <p class="text-gray-600 dark:text-gray-300 font-medium">Onboarded Full-time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="program" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-keploy-primary dark:text-keploy-accent font-semibold text-lg mb-2">DevRel Program</h3>
+                <h2 class="text-4xl sm:text-5xl font-bold">Wanna know what it is like to be a DevRel?</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group p-8 bg-gradient-to-br from-keploy-light to-white dark:from-gray-800 dark:to-gray-900 rounded-2xl border border-gray-200 dark:border-gray-700 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="mb-6 flex justify-center">
+                        <img src="./images/learn.gif" alt="Learn" class="w-24 h-24 object-contain">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Learn</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-center">Learn the day-to-day tasks of a DevRel and master the essential skills needed to thrive in this exciting role.</p>
+                </div>
+                
+                <div class="group p-8 bg-gradient-to-br from-keploy-light to-white dark:from-gray-800 dark:to-gray-900 rounded-2xl border border-gray-200 dark:border-gray-700 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="mb-6 flex justify-center">
+                        <img src="./images/content.gif" alt="Content" class="w-24 h-24 object-contain">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Make Content</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-center">Learn to write and create technical content - the 2nd most important task of being a DevRel.</p>
+                </div>
+                
+                <div class="group p-8 bg-gradient-to-br from-keploy-light to-white dark:from-gray-800 dark:to-gray-900 rounded-2xl border border-gray-200 dark:border-gray-700 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="mb-6 flex justify-center">
+                        <img src="./images/grow.gif" alt="Grow" class="w-24 h-24 object-contain">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Grow</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-center">If a DevRel person is an actor, the community is their stage. Learn to grow with the community.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="community" class="py-24 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-keploy-primary dark:text-keploy-accent font-semibold text-lg mb-2">Community ❤️</h3>
+                <h2 class="text-4xl sm:text-5xl font-bold">Look at what the previous folks have to say!</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="p-6 bg-white dark:bg-gray-900 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center mb-4">
+                        <img src="./images/testimonials/sanskriti.jpg" alt="Sanskriti Harmukh" class="w-16 h-16 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Sanskriti Harmukh</h4>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">GitHub Campus Expert</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 dark:text-gray-300">If you are someone who is looking forward to stepping into the domain of DevRel and is eager to learn its goals in an open source organization then we have a space created for you called Keploy's DevRel Cohort.</p>
+                </div>
+                
+                <div class="p-6 bg-white dark:bg-gray-900 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center mb-4">
+                        <img src="./images/testimonials/animesh.jpg" alt="Animesh Pathak" class="w-16 h-16 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Animesh Pathak</h4>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Gold MLSA</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 dark:text-gray-300">My experience of DevRel Cohort 1.0 will forever resonate in my heart. I am able to improve my skills. All in all, the virtual atmosphere is simply uplifting and I am enjoying this work with such a great team!</p>
+                </div>
+                
+                <div class="p-6 bg-white dark:bg-gray-900 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center mb-4">
+                        <img src="./images/testimonials/roy.jpg" alt="Jyotirmoy Roy" class="w-16 h-16 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Jyotirmoy Roy</h4>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">IRLamigo</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 dark:text-gray-300">Participating in Keploy's DevRel Cohort as a mentee was an exceptional journey that enriched my knowledge and skills about DevRel role in an open-source company.</p>
+                </div>
+                
+                <div class="p-6 bg-white dark:bg-gray-900 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center mb-4">
+                        <img src="https://avatars.githubusercontent.com/u/65999534?v=4" alt="Diganta Kr Banik" class="w-16 h-16 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Diganta Kr Banik</h4>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Web Developer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 dark:text-gray-300">DevRel was something new to me. I had a great experience during the cohort as a mentee and learnt a lot during the contribution period.</p>
+                </div>
+                
+                <div class="p-6 bg-white dark:bg-gray-900 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center mb-4">
+                        <img src="./images/testimonials/shashwat.jpg" alt="Shashwat Gupta" class="w-16 h-16 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Shashwat Gupta</h4>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Backend Developer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 dark:text-gray-300">Keploy's DevRel Cohort has been a game-changer. Immersed in Developer Relations within open-source, I learned effective communication and the key role DevRel plays.</p>
+                </div>
+                
+                <div class="p-6 bg-white dark:bg-gray-900 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center mb-4">
+                        <img src=" " alt="Arindam Majumder" class="w-16 h-16 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Arindam Majumder</h4>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">DevRel @getpieces</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 dark:text-gray-300">It was a Great learning Experience and got to explore many aspects of DevRel. If you want to experience what a DevRel is, this program is a really great opportunity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="newsletter" class="py-24 bg-gradient-to-r from-keploy-primary to-keploy-accent">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl sm:text-5xl font-bold text-white mb-6">Stay Updated with Keploy</h2>
+            <p class="text-xl text-white/90 mb-8">Subscribe to our newsletter to get the latest updates about DevRel programs, community events, and more!</p>
+            
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-4 max-w-2xl mx-auto">
+                <input type="email" id="newsletter-email" placeholder="Enter your email" required class="flex-1 px-6 py-4 rounded-full text-gray-900 focus:outline-none focus:ring-4 focus:ring-white/50">
+                <button type="submit" class="px-8 py-4 bg-white text-keploy-primary rounded-full font-semibold hover:bg-gray-100 transition-colors duration-300 shadow-lg hover:shadow-xl">
+                    Subscribe
+                </button>
+            </form>
+            
+            <p id="newsletter-message" class="mt-4 text-white/80 hidden"></p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 dark:bg-black text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <img src="./images/keploy-logo.png" alt="Keploy" class="h-8 mb-4">
+                    <p class="text-sm">Keploy is a functional testing toolkit for developers. Join our DevRel program and grow with the community.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-keploy-accent transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-keploy-accent transition-colors">About</a></li>
+                        <li><a href="#program" class="hover:text-keploy-accent transition-colors">Program</a></li>
+                        <li><a href="#community" class="hover:text-keploy-accent transition-colors">Community</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-white mb-4">External Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="https://keploy.io" target="_blank" class="hover:text-keploy-accent transition-colors">Keploy Website</a></li>
+                        <li><a href="https://github.com/keploy/keploy" target="_blank" class="hover:text-keploy-accent transition-colors">GitHub Repository</a></li>
+                        <li><a href="https://keploy.io/blog" target="_blank" class="hover:text-keploy-accent transition-colors">Blog</a></li>
+                        <li><a href="https://docs.keploy.io" target="_blank" class="hover:text-keploy-accent transition-colors">Documentation</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-sm mb-4 md:mb-0">&copy; 2025 Keploy. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="https://keploy.slack.com/" target="_blank" class="hover:text-keploy-accent transition-colors">Slack</a>
+                    <a href="https://twitter.com/Keployio" target="_blank" class="hover:text-keploy-accent transition-colors">Twitter</a>
+                    <a href="https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg" target="_blank" class="hover:text-keploy-accent transition-colors">YouTube</a>
+                    <a href="https://www.linkedin.com/company/keploy/" target="_blank" class="hover:text-keploy-accent transition-colors">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+        const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            themeToggleLightIcon.classList.remove('hidden');
+        } else {
+            themeToggleDarkIcon.classList.remove('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', function() {
+            themeToggleDarkIcon.classList.toggle('hidden');
+            themeToggleLightIcon.classList.toggle('hidden');
+
+            if (localStorage.getItem('theme')) {
+                if (localStorage.getItem('theme') === 'light') {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('theme', 'dark');
+                } else {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('theme', 'light');
+                }
+            } else {
+                if (document.documentElement.classList.contains('dark')) {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('theme', 'dark');
+                }
+            }
+        });
+
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        const newsletterForm = document.getElementById('newsletter-form');
+        const newsletterMessage = document.getElementById('newsletter-message');
+
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('newsletter-email').value;
+            
+            newsletterMessage.textContent = 'Thank you for subscribing! We\'ll keep you updated.';
+            newsletterMessage.classList.remove('hidden');
+            newsletterForm.reset();
+            
+            setTimeout(() => {
+                newsletterMessage.classList.add('hidden');
+            }, 5000);
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
