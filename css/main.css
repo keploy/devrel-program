@@ -2377,6 +2377,7 @@ html.no-csstransitions .home-content__main {
     padding-bottom: 13.2rem;
     background-color: #FFFFFF;
     color: #757575;
+    mix-blend-mode: normal;
     position: relative;
 }
 
