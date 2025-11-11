@@ -1,0 +1,490 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* Custom Scrollbar Styling - Keploy Theme */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #ffffff;
+  border-left: 1px solid #e2e8f0;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background-color: #0a0a0a;
+  border-left: 1px solid #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #ff914d;
+  border-radius: 5px;
+  border: 2px solid #ffffff;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  border: 2px solid #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff7a2e;
+}
+
+/* Firefox scrollbar styling */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #ff914d #ffffff;
+}
+
+.dark * {
+  scrollbar-color: #ff914d #0a0a0a;
+}
+
+:root {
+  /* Keploy Official Color Palette - Primary Colors */
+  --primary-50: #ffffff;
+  --primary-100: #ffb575;
+  --primary-200: #ffd0a0;
+  --primary-300: #ff914d; /* Main brand color */
+  --primary-400: #e67643;
+  --primary-500: #c95919;
+
+  /* Secondary Colors - Dark Blues */
+  --secondary-50: #ffffff;
+  --secondary-100: #29456e;
+  --secondary-200: #537fa1;
+  --secondary-300: #00163d; /* Main text color */
+  --secondary-400: #000e27;
+  --secondary-500: #00061a;
+
+  /* Neutral Colors */
+  --neutral-100: #f5f5f5; /* Main page background */
+  --neutral-200: #ffffff; /* Card backgrounds */
+  --neutral-300: #e6e2d4; /* Borders and dividers */
+
+  /* Accent Colors */
+  --accent-100: #16704c;
+  --accent-200: #5f3131;
+  --accent-300: #ef546b;
+  --accent-400: #d9cd9c;
+  --accent-500: #e6e2d4;
+
+  /* Grayscale */
+  --gray-100: #fbfbfb;
+  --gray-200: #eaeaea;
+  --gray-300: #dfdfdf;
+  --gray-400: #999999;
+  --gray-500: #7f7f7f;
+  --gray-600: #666666;
+  --gray-700: #4c4c4c;
+  --gray-800: #333333;
+  --gray-900: #191919;
+
+  /* Standard theme variables */
+  color-scheme: light;
+  --radius: 0.5rem;
+  --background: var(--neutral-100);
+  --foreground: var(--secondary-300);
+  --card: var(--neutral-200);
+  --card-foreground: var(--secondary-300);
+  --popover: var(--neutral-200);
+  --popover-foreground: var(--secondary-300);
+  --primary: var(--primary-300);
+  --primary-foreground: #ffffff;
+  --secondary: var(--neutral-100);
+  --secondary-foreground: var(--secondary-300);
+  --accent: var(--accent-500);
+  --accent-foreground: var(--secondary-300);
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: var(--gray-300);
+  --input: var(--gray-300);
+  --ring: var(--primary-300);
+  --muted: var(--neutral-100);
+  --muted-foreground: var(--gray-500);
+}
+
+.dark {
+  /* Dark theme - Keploy colors adapted for dark mode */
+  --background: var(--secondary-400);
+  --foreground: var(--neutral-200);
+  --card: var(--secondary-300);
+  --card-foreground: var(--neutral-200);
+  --popover: var(--secondary-300);
+  --popover-foreground: var(--neutral-200);
+  --primary: var(--primary-300);
+  --primary-foreground: #ffffff;
+  --secondary: var(--secondary-500);
+  --secondary-foreground: var(--neutral-200);
+  --accent: var(--secondary-100);
+  --accent-foreground: var(--neutral-200);
+  --destructive: #f87171;
+  --destructive-foreground: #ffffff;
+  --border: var(--secondary-100);
+  --input: var(--secondary-100);
+  --ring: var(--primary-300);
+  --muted: var(--secondary-500);
+  --muted-foreground: var(--gray-400);
+
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --background: #0a0a0a;
+    --foreground: #f8fafc;
+    --color-background: #0a0a0a;
+    --color-foreground: #f8fafc;
+    --card-bg: #0f172a;
+    --card-border: #1e293b;
+    --muted: #1e293b;
+    --muted-foreground: #94a3b8;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    var(--font-inter),
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: #fff5ed; /* Light orangish background for light mode */
+}
+
+.dark body {
+  background-color: var(--background);
+}
+
+/* Font utility classes */
+.font-inter {
+  font-family:
+    var(--font-inter),
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+/* Modern Button Styles - Keploy Theme */
+.btn {
+  display: inline-block;
+  font-family: var(--font-montserrat), sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  height: auto;
+  line-height: 1.5;
+  padding: 0.875rem 2rem;
+  margin: 0 0.5rem 1rem 0;
+  background: #ff914d;
+  color: #ffffff;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+  border: none;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background: #ff7a2e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 145, 77, 0.3);
+}
+
+.btn--stroke {
+  background: transparent !important;
+  border: 2px solid #ff914d;
+  color: #ff914d;
+  line-height: 1.5;
+}
+
+.btn--stroke:hover {
+  background: #ff914d !important;
+  border: 2px solid #ff914d;
+  color: #ffffff;
+}
+
+.link-icon {
+  color: grey;
+  transition: color 0.18s ease-in-out;
+}
+.dark .link-icon {
+  color: var(--color-white);
+}
+
+/* Ensure smooth scrolling for anchor links */
+a[href^='#'] {
+  scroll-behavior: smooth;
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Fade-Up Animation Keyframes */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Fade-Up Animation - Viewport triggered - Faster and more pronounced */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.fade-up.visible {
+  animation: fadeUp 0.4s ease-out forwards;
+}
+
+/* Staggered delays for fade-up animations - Quicker timing */
+.fade-up-delay-100.visible {
+  animation: fadeUp 0.4s ease-out 0.05s forwards;
+}
+
+.fade-up-delay-200.visible {
+  animation: fadeUp 0.4s ease-out 0.1s forwards;
+}
+
+.fade-up-delay-300.visible {
+  animation: fadeUp 0.4s ease-out 0.15s forwards;
+}
+
+.fade-up-delay-400.visible {
+  animation: fadeUp 0.4s ease-out 0.2s forwards;
+}
+
+.fade-up-delay-500.visible {
+  animation: fadeUp 0.4s ease-out 0.25s forwards;
+}
+
+.fade-up-delay-600.visible {
+  animation: fadeUp 0.4s ease-out 0.3s forwards;
+}
+
+/* Appear Animation Keyframes - For immediate load animations */
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Appear Animation Utility Classes - Immediate load animations */
+.animate-appear {
+  animation: appear 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+/* Staggered Animation Delays */
+.animate-appear-delay-1 {
+  animation: appear 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.08s forwards;
+  opacity: 0;
+}
+
+.animate-appear-delay-2 {
+  animation: appear 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.16s forwards;
+  opacity: 0;
+}
+
+.animate-appear-delay-3 {
+  animation: appear 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.24s forwards;
+  opacity: 0;
+}
+
+.animate-appear-delay-4 {
+  animation: appear 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.32s forwards;
+  opacity: 0;
+}
+
+.animate-appear-delay-5 {
+  animation: appear 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards;
+  opacity: 0;
+}
+
+.animate-appear-delay-6 {
+  animation: appear 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.48s forwards;
+  opacity: 0;
+}
+
+/* Scroll-triggered appear animations - visible by default */
+.animate-on-scroll {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-on-scroll.before-visible {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.animate-on-scroll-delay-1 {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.08s,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.08s;
+}
+
+.animate-on-scroll-delay-1.before-visible {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.animate-on-scroll-delay-2 {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.16s,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.16s;
+}
+
+.animate-on-scroll-delay-2.before-visible {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.animate-on-scroll-delay-3 {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.24s,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.24s;
+}
+
+.animate-on-scroll-delay-3.before-visible {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.animate-on-scroll-delay-4 {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.32s,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.32s;
+}
+
+.animate-on-scroll-delay-4.before-visible {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.animate-on-scroll-delay-5 {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s;
+}
+
+.animate-on-scroll-delay-5.before-visible {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.animate-on-scroll-delay-6 {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.48s,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.48s;
+}
+
+.animate-on-scroll-delay-6.before-visible {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* NProgress Orange Loading Bar Styles - Keploy Theme */
+#nprogress {
+  pointer-events: none;
+}
+
+#nprogress .bar {
+  background: #ff914d !important;
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+}
+
+#nprogress .peg {
+  display: block;
+  position: absolute;
+  right: 0px;
+  width: 100px;
+  height: 100%;
+  box-shadow:
+    0 0 10px #ff914d,
+    0 0 5px #ff914d;
+  opacity: 1;
+  transform: rotate(3deg) translate(0px, -4px);
+}
